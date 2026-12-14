@@ -1,102 +1,103 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "source": "GitHub API",
   "repos": {
     "analysis-tools-dev/static-analysis": {
-      "stars": 14943,
-      "last_commit": "2026-12-03",
+      "stars": 14965,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "MIT"
     },
     "Anugrahsr/Awesome-web3-Security": {
-      "stars": 1634,
+      "stars": 1636,
       "last_commit": "2026-03-01",
       "archived": false
     },
     "apache/caldera": {
-      "stars": 7615,
-      "last_commit": "2026-12-01",
+      "stars": 7630,
+      "last_commit": "2026-12-10",
       "archived": false,
       "license": "Apache-2.0"
     },
     "aquasecurity/trivy": {
-      "stars": 40072,
-      "last_commit": "2026-12-07",
+      "stars": 40213,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "Apache-2.0"
     },
     "ashishb/android-security-awesome": {
-      "stars": 9884,
-      "last_commit": "2026-11-30",
+      "stars": 9903,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "Apache-2.0"
     },
     "ashishb/osx-and-ios-security-awesome": {
       "stars": 1789,
-      "last_commit": "2026-11-29",
+      "last_commit": "2026-12-09",
       "archived": false,
       "license": "CC0-1.0"
     },
     "bee-san/RustScan": {
-      "stars": 20900,
-      "last_commit": "2026-11-04",
+      "stars": 20941,
+      "last_commit": "2026-12-07",
       "archived": false,
       "license": "GPL-3.0"
     },
     "brootware/awesome-cyber-security-university": {
-      "stars": 3925,
+      "stars": 3952,
       "last_commit": "2026-12-02",
       "archived": false,
       "license": "CC0-1.0"
     },
     "bst04/CyberSources": {
-      "stars": 2512,
+      "stars": 2523,
       "last_commit": "2026-12-03",
       "archived": false,
       "license": "MIT"
     },
     "caesar0301/awesome-pcaptools": {
-      "stars": 3450,
+      "stars": 3455,
       "last_commit": "2025-09-03",
       "archived": false,
       "license": "CC0-1.0"
     },
     "ctf-wiki/ctf-wiki": {
-      "stars": 9827,
+      "stars": 9839,
       "last_commit": "2026-12-07",
       "archived": false
     },
     "Cugu/awesome-forensics": {
-      "stars": 5280,
+      "stars": 5287,
       "last_commit": "2026-12-03",
       "archived": false,
       "license": "CC0-1.0"
     },
     "danielmiessler/SecLists": {
-      "stars": 75183,
-      "last_commit": "2026-12-07",
+      "stars": 75326,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "MIT"
     },
     "DavidProbinsky/RedTeam-Physical-Tools": {
-      "stars": 635,
-      "last_commit": "2026-11-24",
+      "stars": 639,
+      "last_commit": "2026-12-10",
       "archived": false,
-      "license": "MIT"
+      "renamed_to": "RedTeamVip/RedTeam-Physical-Tools",
+      "license": "CC-BY-4.0"
     },
     "DeepSpaceHarbor/Awesome-AI-Security": {
-      "stars": 1717,
+      "stars": 1716,
       "last_commit": "2026-03-08",
       "archived": false
     },
     "digininja/DVWA": {
-      "stars": 14141,
-      "last_commit": "2026-11-17",
+      "stars": 14174,
+      "last_commit": "2026-12-11",
       "archived": false,
       "license": "GPL-3.0"
     },
     "djadmin/awesome-bug-bounty": {
-      "stars": 6006,
+      "stars": 6019,
       "last_commit": "2026-03-07",
       "archived": false,
       "license": "CC0-1.0"
@@ -108,142 +109,142 @@
       "license": "CC0-1.0"
     },
     "enaqx/awesome-pentest": {
-      "stars": 27938,
+      "stars": 27996,
       "last_commit": "2026-07-25",
       "archived": false
     },
     "ffuf/ffuf": {
-      "stars": 17173,
+      "stars": 17221,
       "last_commit": "2026-09-26",
       "archived": false,
       "license": "MIT"
     },
     "fortra/impacket": {
-      "stars": 16367,
-      "last_commit": "2026-12-02",
+      "stars": 16385,
+      "last_commit": "2026-12-09",
       "archived": false
     },
     "frida/frida": {
-      "stars": 23183,
-      "last_commit": "2026-12-04",
+      "stars": 23246,
+      "last_commit": "2026-12-10",
       "archived": false
     },
     "Gallopsled/pwntools": {
-      "stars": 13922,
-      "last_commit": "2026-11-25",
+      "stars": 13931,
+      "last_commit": "2026-12-11",
       "archived": false
     },
     "gchq/CyberChef": {
-      "stars": 36686,
-      "last_commit": "2026-12-07",
+      "stars": 36745,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "Apache-2.0"
     },
     "gitleaks/gitleaks": {
-      "stars": 31619,
+      "stars": 31792,
       "last_commit": "2026-10-23",
       "archived": false,
       "license": "MIT"
     },
     "google/osv-scanner": {
-      "stars": 11724,
-      "last_commit": "2026-12-06",
+      "stars": 11776,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "Apache-2.0"
     },
     "GTFOBins/GTFOBins.github.io": {
-      "stars": 13939,
+      "stars": 13967,
       "last_commit": "2026-05-27",
       "archived": false,
       "license": "GPL-3.0"
     },
     "Hack-with-Github/Awesome-Hacking": {
-      "stars": 127551,
+      "stars": 128170,
       "last_commit": "2026-10-27",
       "archived": false,
       "license": "CC0-1.0"
     },
     "HACKE-RC/awesome-reversing": {
-      "stars": 1577,
+      "stars": 1578,
       "last_commit": "2025-03-18",
       "archived": false
     },
     "Hacker0x01/hacker101": {
-      "stars": 14667,
+      "stars": 14675,
       "last_commit": "2025-02-22",
       "archived": false
     },
     "HackTricks-wiki/hacktricks": {
-      "stars": 12912,
-      "last_commit": "2026-12-07",
+      "stars": 12962,
+      "last_commit": "2026-12-14",
       "archived": false
     },
     "hashcat/hashcat": {
-      "stars": 27477,
-      "last_commit": "2026-12-07",
+      "stars": 27527,
+      "last_commit": "2026-12-14",
       "archived": false
     },
     "hslatman/awesome-industrial-control-system-security": {
-      "stars": 2058,
+      "stars": 2059,
       "last_commit": "2025-10-10",
       "archived": false,
       "license": "Apache-2.0"
     },
     "hslatman/awesome-threat-intelligence": {
-      "stars": 10927,
+      "stars": 10944,
       "last_commit": "2026-10-30",
       "archived": false,
       "license": "Apache-2.0"
     },
     "infosecB/awesome-detection-engineering": {
-      "stars": 1411,
+      "stars": 1417,
       "last_commit": "2026-11-23",
       "archived": false,
       "license": "CC0-1.0"
     },
     "infoslack/awesome-web-hacking": {
-      "stars": 7381,
+      "stars": 7386,
       "last_commit": "2026-10-29",
       "archived": false,
       "license": "MIT"
     },
     "jacobdjwilson/awesome-annual-security-reports": {
-      "stars": 1254,
-      "last_commit": "2026-12-03",
+      "stars": 1259,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "MIT"
     },
     "jaredthecoder/awesome-vehicle-security": {
-      "stars": 4814,
+      "stars": 4824,
       "last_commit": "2026-05-30",
       "archived": false,
       "license": "CC0-1.0"
     },
     "jivoi/awesome-osint": {
-      "stars": 31675,
-      "last_commit": "2026-11-29",
+      "stars": 31880,
+      "last_commit": "2026-12-14",
       "archived": false
     },
     "Joe-B-Security/awesome-prompt-injection": {
-      "stars": 752,
+      "stars": 757,
       "last_commit": "2026-09-11",
       "archived": false,
       "license": "CC0-1.0"
     },
     "joe-shenouda/awesome-cyber-skills": {
-      "stars": 4841,
+      "stars": 4856,
       "last_commit": "2026-11-30",
       "archived": false,
       "license": "CC0-1.0"
     },
     "juice-shop/juice-shop": {
-      "stars": 14670,
-      "last_commit": "2026-11-28",
+      "stars": 14766,
+      "last_commit": "2026-12-08",
       "archived": false,
       "license": "MIT"
     },
     "Karneades/awesome-malware-persistence": {
-      "stars": 329,
+      "stars": 332,
       "last_commit": "2026-08-25",
       "archived": false,
       "license": "CC0-1.0"
@@ -260,395 +261,395 @@
       "archived": false
     },
     "lirantal/awesome-nodejs-security": {
-      "stars": 3066,
+      "stars": 3067,
       "last_commit": "2026-10-18",
       "archived": false
     },
     "log2timeline/plaso": {
-      "stars": 2211,
+      "stars": 2219,
       "last_commit": "2026-11-25",
       "archived": false,
       "license": "Apache-2.0"
     },
     "LOLBAS-Project/LOLBAS": {
-      "stars": 8986,
+      "stars": 8994,
       "last_commit": "2026-12-06",
       "archived": false,
       "license": "GPL-3.0"
     },
     "mandiant/capa": {
-      "stars": 6394,
+      "stars": 6416,
       "last_commit": "2026-12-04",
       "archived": false,
       "license": "Apache-2.0"
     },
     "meirwah/awesome-incident-response": {
-      "stars": 9640,
+      "stars": 9663,
       "last_commit": "2026-11-26",
       "archived": false,
       "license": "Apache-2.0"
     },
     "MobSF/Mobile-Security-Framework-MobSF": {
-      "stars": 22454,
-      "last_commit": "2026-12-07",
+      "stars": 22526,
+      "last_commit": "2026-12-13",
       "archived": false,
       "license": "GPL-3.0"
     },
     "n0kovo/awesome-password-cracking": {
-      "stars": 1177,
+      "stars": 1182,
       "last_commit": "2026-11-12",
       "archived": false,
       "license": "CC0-1.0"
     },
     "NationalSecurityAgency/ghidra": {
-      "stars": 102387,
-      "last_commit": "2026-12-07",
+      "stars": 103049,
+      "last_commit": "2026-12-11",
       "archived": false,
       "license": "Apache-2.0"
     },
     "nicholasaleks/Awesome-Drone-Hacking": {
-      "stars": 231,
+      "stars": 234,
       "last_commit": "2026-09-15",
       "archived": false,
       "license": "MIT"
     },
     "nmap/nmap": {
-      "stars": 14207,
+      "stars": 14278,
       "last_commit": "2026-12-06",
       "archived": false
     },
     "NVIDIA/garak": {
-      "stars": 10341,
-      "last_commit": "2026-12-04",
+      "stars": 10436,
+      "last_commit": "2026-12-11",
       "archived": false,
       "license": "Apache-2.0"
     },
     "OISF/suricata": {
-      "stars": 6997,
-      "last_commit": "2026-12-06",
+      "stars": 7023,
+      "last_commit": "2026-12-12",
       "archived": false,
       "license": "GPL-2.0"
     },
     "OJ/gobuster": {
-      "stars": 14389,
+      "stars": 14408,
       "last_commit": "2026-01-13",
       "archived": false,
       "license": "Apache-2.0"
     },
     "onlurking/awesome-infosec": {
-      "stars": 5810,
+      "stars": 5815,
       "last_commit": "2026-08-28",
       "archived": false
     },
     "openwall/john": {
-      "stars": 14003,
-      "last_commit": "2026-12-02",
+      "stars": 14043,
+      "last_commit": "2026-12-13",
       "archived": false
     },
     "Orange-Cyberdefense/GOAD": {
-      "stars": 8713,
+      "stars": 8810,
       "last_commit": "2026-10-23",
       "archived": false,
       "license": "GPL-3.0"
     },
     "osquery/osquery": {
-      "stars": 23838,
-      "last_commit": "2026-12-03",
+      "stars": 23874,
+      "last_commit": "2026-12-14",
       "archived": false
     },
     "OTRF/ThreatHunter-Playbook": {
-      "stars": 4737,
+      "stars": 4742,
       "last_commit": "2025-12-30",
       "archived": false,
       "license": "MIT"
     },
     "owasp-amass/amass": {
-      "stars": 15604,
+      "stars": 15631,
       "last_commit": "2026-10-25",
       "archived": false
     },
     "OWASP/ASVS": {
-      "stars": 3867,
-      "last_commit": "2026-12-02",
+      "stars": 3898,
+      "last_commit": "2026-12-08",
       "archived": false,
       "license": "CC-BY-SA-4.0"
     },
     "OWASP/CheatSheetSeries": {
-      "stars": 34356,
-      "last_commit": "2026-12-07",
+      "stars": 34470,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "CC-BY-SA-4.0"
     },
     "OWASP/mastg": {
-      "stars": 13401,
-      "last_commit": "2026-12-06",
+      "stars": 13411,
+      "last_commit": "2026-12-12",
       "archived": false,
       "license": "CC-BY-SA-4.0"
     },
     "OWASP/wstg": {
-      "stars": 10616,
-      "last_commit": "2026-12-07",
+      "stars": 10666,
+      "last_commit": "2026-12-13",
       "archived": false,
       "license": "CC-BY-SA-4.0"
     },
     "packing-box/awesome-executable-packing": {
-      "stars": 1651,
+      "stars": 1652,
       "last_commit": "2026-11-29",
       "archived": false,
       "license": "CC0-1.0"
     },
     "paragonie/awesome-appsec": {
-      "stars": 7163,
+      "stars": 7164,
       "last_commit": "2026-11-25",
-      "archived": false,
+      "archived": true,
       "license": "MIT"
     },
     "paralax/awesome-honeypots": {
-      "stars": 10716,
+      "stars": 10741,
       "last_commit": "2026-06-01",
       "archived": false,
       "license": "Artistic-2.0"
     },
     "PaulSec/awesome-sec-talks": {
-      "stars": 4254,
+      "stars": 4255,
       "last_commit": "2026-02-17",
       "archived": false
     },
     "peass-ng/PEASS-ng": {
-      "stars": 20937,
-      "last_commit": "2026-12-07",
+      "stars": 20972,
+      "last_commit": "2026-12-14",
       "archived": false
     },
     "pedramamini/awesome-yara": {
-      "stars": 4332,
+      "stars": 4337,
       "last_commit": "2026-06-15",
       "archived": false
     },
     "polycarbohydrate/awesome-tor": {
-      "stars": 146,
-      "last_commit": "2026-12-07",
+      "stars": 148,
+      "last_commit": "2026-12-10",
       "archived": false,
       "license": "CC0-1.0"
     },
     "projectdiscovery/httpx": {
-      "stars": 10710,
-      "last_commit": "2026-12-07",
+      "stars": 10744,
+      "last_commit": "2026-12-13",
       "archived": false,
       "license": "MIT"
     },
     "projectdiscovery/nuclei": {
-      "stars": 33612,
-      "last_commit": "2026-12-07",
+      "stars": 33783,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "MIT"
     },
     "projectdiscovery/subfinder": {
-      "stars": 14936,
-      "last_commit": "2026-12-07",
+      "stars": 14983,
+      "last_commit": "2026-12-11",
       "archived": false,
       "license": "MIT"
     },
     "prowler-cloud/prowler": {
-      "stars": 15403,
-      "last_commit": "2026-12-04",
+      "stars": 15447,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "Apache-2.0"
     },
     "pwndbg/pwndbg": {
-      "stars": 11283,
-      "last_commit": "2026-12-06",
+      "stars": 11295,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "MIT"
     },
     "qazbnm456/awesome-web-security": {
-      "stars": 14137,
+      "stars": 14166,
       "last_commit": "2026-11-02",
       "archived": false
     },
     "radareorg/radare2": {
-      "stars": 25592,
-      "last_commit": "2026-12-07",
+      "stars": 25634,
+      "last_commit": "2026-12-14",
       "archived": false
     },
     "rapid7/metasploit-framework": {
-      "stars": 39761,
-      "last_commit": "2026-12-05",
+      "stars": 39825,
+      "last_commit": "2026-12-12",
       "archived": false
     },
     "redcanaryco/atomic-red-team": {
-      "stars": 12972,
+      "stars": 13004,
       "last_commit": "2026-11-06",
       "archived": false,
       "license": "MIT"
     },
     "redhuntlabs/Awesome-Asset-Discovery": {
-      "stars": 2923,
+      "stars": 2928,
       "last_commit": "2025-01-22",
       "archived": false,
       "license": "CC0-1.0"
     },
     "rizinorg/cutter": {
-      "stars": 20344,
-      "last_commit": "2026-12-02",
+      "stars": 20388,
+      "last_commit": "2026-12-10",
       "archived": false,
       "license": "GPL-3.0"
     },
     "rmusser01/Infosec_Reference": {
-      "stars": 6049,
+      "stars": 6052,
       "last_commit": "2026-11-17",
       "archived": false,
       "license": "MIT"
     },
     "robertdavidgraham/masscan": {
-      "stars": 26211,
+      "stars": 26222,
       "last_commit": "2026-10-05",
       "archived": false,
       "license": "AGPL-3.0"
     },
     "samanL33T/Awesome-Mainframe-Hacking": {
-      "stars": 503,
+      "stars": 505,
       "last_commit": "2025-01-29",
       "archived": false,
       "license": "CC-BY-SA-4.0"
     },
     "satta/awesome-suricata": {
-      "stars": 254,
-      "last_commit": "2026-12-06",
+      "stars": 257,
+      "last_commit": "2026-12-12",
       "archived": false,
       "license": "CC0-1.0"
     },
     "sbilly/awesome-security": {
-      "stars": 15216,
+      "stars": 15253,
       "last_commit": "2026-01-11",
       "archived": false,
       "license": "MIT"
     },
     "semgrep/semgrep": {
-      "stars": 18232,
-      "last_commit": "2026-12-02",
+      "stars": 18335,
+      "last_commit": "2026-12-10",
       "archived": false,
       "license": "LGPL-2.1"
     },
     "shieldfy/API-Security-Checklist": {
-      "stars": 23382,
-      "last_commit": "2026-12-06",
+      "stars": 23395,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "MIT"
     },
     "SigmaHQ/sigma": {
-      "stars": 11663,
-      "last_commit": "2026-12-07",
+      "stars": 11710,
+      "last_commit": "2026-12-10",
       "archived": false
     },
     "sleuthkit/autopsy": {
-      "stars": 3480,
+      "stars": 3491,
       "last_commit": "2026-05-04",
       "archived": false
     },
     "sobolevn/awesome-cryptography": {
-      "stars": 7230,
+      "stars": 7241,
       "last_commit": "2026-07-15",
       "archived": false
     },
     "SpecterOps/BloodHound": {
-      "stars": 3645,
-      "last_commit": "2026-12-04",
+      "stars": 3671,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "Apache-2.0"
     },
     "sqlmapproject/sqlmap": {
-      "stars": 39159,
-      "last_commit": "2026-12-07",
+      "stars": 39233,
+      "last_commit": "2026-12-13",
       "archived": false
     },
     "sroberts/awesome-iocs": {
-      "stars": 1041,
+      "stars": 1045,
       "last_commit": "2026-10-01",
       "archived": false,
       "license": "CC0-1.0"
     },
     "swisskyrepo/PayloadsAllTheThings": {
-      "stars": 83278,
-      "last_commit": "2026-12-05",
+      "stars": 83508,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "MIT"
     },
     "The-Art-of-Hacking/h4cker": {
-      "stars": 30540,
+      "stars": 30622,
       "last_commit": "2026-11-17",
       "archived": false,
       "license": "MIT"
     },
     "trufflesecurity/trufflehog": {
-      "stars": 29906,
-      "last_commit": "2026-12-07",
+      "stars": 30063,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "AGPL-3.0"
     },
     "TupleType/awesome-cicd-attacks": {
-      "stars": 648,
+      "stars": 650,
       "last_commit": "2026-06-02",
       "archived": false,
       "license": "CC0-1.0"
     },
     "Velocidex/velociraptor": {
-      "stars": 4578,
-      "last_commit": "2026-12-07",
+      "stars": 4618,
+      "last_commit": "2026-12-14",
       "archived": false
     },
     "VirusTotal/yara": {
-      "stars": 10096,
+      "stars": 10114,
       "last_commit": "2026-12-05",
       "archived": false,
       "license": "BSD-3-Clause"
     },
     "volatilityfoundation/volatility3": {
-      "stars": 4659,
+      "stars": 4688,
       "last_commit": "2026-12-07",
       "archived": false
     },
     "vulhub/vulhub": {
-      "stars": 21567,
+      "stars": 21586,
       "last_commit": "2026-10-17",
       "archived": false,
       "license": "MIT"
     },
     "W00t3k/Awesome-Cellular-Hacking": {
-      "stars": 4172,
+      "stars": 4186,
       "last_commit": "2026-12-05",
       "archived": false
     },
     "WebGoat/WebGoat": {
-      "stars": 9517,
-      "last_commit": "2026-12-07",
+      "stars": 9534,
+      "last_commit": "2026-12-13",
       "archived": false
     },
     "wireshark/wireshark": {
-      "stars": 10516,
-      "last_commit": "2026-12-07",
+      "stars": 10598,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "GPL-2.0"
     },
     "x64dbg/x64dbg": {
-      "stars": 50511,
+      "stars": 50593,
       "last_commit": "2026-12-05",
       "archived": false
     },
     "xairy/linux-kernel-exploitation": {
-      "stars": 6703,
+      "stars": 6710,
       "last_commit": "2026-12-04",
       "archived": false,
       "license": "CC-BY-4.0"
     },
     "zaproxy/zaproxy": {
-      "stars": 16389,
-      "last_commit": "2026-12-07",
+      "stars": 16449,
+      "last_commit": "2026-12-14",
       "archived": false,
       "license": "Apache-2.0"
     },
     "zeek/zeek": {
-      "stars": 8340,
-      "last_commit": "2026-12-07",
+      "stars": 8363,
+      "last_commit": "2026-12-14",
       "archived": false
     }
   }
